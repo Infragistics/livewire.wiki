@@ -7,5 +7,6 @@ The following features are planned for the 1.0 release:
   - custom replacement tokens (build flags)
   - links to API documentation
 - Tabbed documents
+- Improve cursor placement logic for keyboard shortcuts
 - Error handling
 - Automated tests
