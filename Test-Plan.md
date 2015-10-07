@@ -8,7 +8,7 @@
 Clone Livewire to your machine and [follow the directions for setup](https://github.com/infragistics/livewire#installing-and-running-the-app).
 
 ## Reporting Bugs
-- [Create an issue](https://github.com/Infragistics/livewire/issues) and add the bug label to it
+- [Create an issue](https://github.com/Infragistics/livewire/issues) and add the `bug` label to it
 
 ## Functionality
 
