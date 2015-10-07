@@ -2,10 +2,13 @@
 ## Strategy
 ### Assumptions
 - Install [Node.js](http://nodejs.org)
-- Install [Gulp.js](http://gulpjs.com/) by running npm install –global gulp
+- Install [Gulp.js](http://gulpjs.com/) by running `npm install –global gulp`
 
 ## Setup
 Clone Livewire to your machine and [follow the directions for setup](https://github.com/infragistics/livewire#installing-and-running-the-app).
+
+## Reporting Bugs
+- [Create an issue](https://github.com/Infragistics/livewire/issues) and add the bug label to it
 
 ## Functionality
 
