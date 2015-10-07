@@ -69,5 +69,6 @@ Editing Documents
 - You cannot change the width or collapse the editor or preview pane
 - Opening very large files slows the editor down significantly (perhaps this is an ACE issue?)
 - Need to implement search and replace (the current `ctrl + r` mapping may be getting in the way of the ACE default functionality)
+- Need to implemented automated UI testing
 
 **Note:** This document was written in Livewire ;)
