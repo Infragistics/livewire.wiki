@@ -52,6 +52,7 @@ Editing Documents
 - When the cursor is focused on the editor, pressing `ctrl + f` exposes a find dialog allowing you to find text in the document
 - The cursor location persists per-document when switching tabs
 - When opening a new document the preview pane scrolls to the top for long topics
+- When minimized, pressing `ctrl + f12` restores the editor and brings it to focus
 
 ## Performance
 
