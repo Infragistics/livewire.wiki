@@ -1,4 +1,4 @@
-The following features are planned for the 1.0 release:
+The following features are planned for the 2.0 release:
 
 - Spell check
 - Alert on exit for unsaved changes
