@@ -66,7 +66,7 @@ Editing Documents
 - Files must be saved using [BOM](https://en.wikipedia.org/wiki/Byte_order_mark)
 - After saving, files must have the same content as displayed in the editor
 - The editor may have AsciiDoc and Markdown files open simultaneously
-  - When a tabs is switched the appropriate grammar engine is always used for the correct document
+  - When a tab is switched the appropriate grammar engine is always used for the correct document
   
 ## Known Issues
 - Spell check is not yet implemented
