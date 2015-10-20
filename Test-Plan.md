@@ -69,7 +69,6 @@ Editing Documents
   - When a tab is switched the appropriate grammar engine is always used for the correct document
   
 ## Known Issues
-- Spell check is not yet implemented
 - You cannot change the width or collapse the editor or preview pane
 - Opening very large files slows the editor down significantly (perhaps this is an ACE issue?)
 - Need to implement search and replace (the current `ctrl + r` mapping may be getting in the way of the ACE default functionality)
