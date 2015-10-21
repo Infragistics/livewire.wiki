@@ -1,3 +1,4 @@
+Make sure to check out the [default shortcuts available for the Ace editor](https://github.com/ajaxorg/ace/wiki/Default-Keyboard-Shortcuts).
 
 **Note:** Replace `CTRL` for `CMD` on a Mac.
 
