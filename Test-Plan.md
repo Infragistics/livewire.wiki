@@ -44,11 +44,12 @@ Editing Documents
 - Pressing `ctrl + /` surrounds the selected text with quote formatting
 - Pressing `ctrl + .` adds unordered list item formatting to the beginning of a line
 - Pressing `ctrl + ,` adds ordered list item formatting to the beginning of a line
-- Pressing `ctrl + h` adds horizontal rule formatting on a line
+- Pressing `ctrl + -` adds horizontal rule formatting on a line
 - Pressing `ctrl + s` saves the current document (and forces a save as if the document is new)
 - Pressing `ctrl + shift + s` save as
 - Pressing `ctrl + shift + h` save as HTML
 - Pressing `ctrl + z` will undo the last edit
+- Pressing `ctrl + h` exposes the find/replace dialog
 - When the cursor is focused on the editor, pressing `ctrl + f` exposes a find dialog allowing you to find text in the document
 - The cursor location persists per-document when switching tabs
 - When opening a new document the preview pane scrolls to the top for long topics
