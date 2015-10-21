@@ -1,1 +1,1 @@
-The next version is v1.1. See what's slated for that release by checking out the backlog in the [waffle.io](https://waffle.io/infragistics/livewire) board.
+The next version is v1.1. See what's slated for that release by checking out the [issues tagged with 1.1](https://github.com/Infragistics/livewire/milestones/1.1).
