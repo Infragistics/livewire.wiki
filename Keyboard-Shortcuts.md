@@ -14,7 +14,7 @@ Heading 3 | CTRL + 3
 Quote | CTRL + '
 Unordered list item | CTRL + .
 Ordered list item | CTRL + ,
-Horizontal Rule | CTRL + H
+Horizontal Rule | CTRL + -
 
 ## Other Shortcuts
 Description | Shortcut
