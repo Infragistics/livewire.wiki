@@ -1,10 +1,1 @@
-The following features are planned for the 2.0 release:
-
-- Spell check
-- Alert on exit for unsaved changes
-- Plugin system to support:
-  - custom replacement tokens (build flags)
-  - links to API documentation
-- Tabbed documents
-- Error handling
-- Automated tests
+The next version is v1.1. See what's slated for that release by checking out the backlog in the [waffle.io](https://waffle.io/infragistics/livewire) board.
