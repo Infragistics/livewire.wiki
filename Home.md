@@ -5,4 +5,5 @@ Livewire is a web content editor primarily for use by [Infragistics](http://infr
 - [Architectural Overview](architectural-overview)
 - [Roadmap](roadmap)
 - [Keyboard Shortcuts](keyboard-shortcuts)
+- [Test Plan](test-plan)
 - [Debugging](debugging)
