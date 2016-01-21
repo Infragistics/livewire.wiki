@@ -50,6 +50,7 @@ Editing Documents
 - Pressing `ctrl + shift + h` save as HTML
 - Pressing `ctrl + z` will undo the last edit
 - Pressing `ctrl + h` exposes the find/replace dialog
+- Pasting text copied from the editor preserves whitespace
 - When the cursor is focused on the editor, pressing `ctrl + f` exposes a find dialog allowing you to find text in the document
 - The cursor location persists per-document when switching tabs
 - When opening a new document the preview pane scrolls to the top for long topics
