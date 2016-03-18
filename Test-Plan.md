@@ -65,8 +65,6 @@ Editing Documents
 ## Performance
 
 - Opening a large amount of files should not affect the editing experience a topic
-- Opening a very large file should not affect the editing experience a topic
-- Opening a large amount of very large files should not affect the editing experience a topic
 - Switching back and forth between tabs should be instantaneous
 
 ## Scenarios
