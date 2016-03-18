@@ -39,7 +39,9 @@ Editing Documents
 - Pressing `ctrl + b` surrounds the selected text with bold formatting
 - Pressing `ctrl + i` surrounds the selected text with italic formatting
 - Pressing `ctrl + shift + b` inserts image formatting text
-- Pressing `ctrl + k` surrounds the selected text with link formatting
+- Pressing `ctrl + k` opens the link dialog
+  - Pressing the Browse button opens a file explorer to select a file
+  - Once a file is selected the file name is renamed to match web conventions
 - Pressing `ctrl + d` surrounds the selected text with inline code formatting
 - Pressing `ctrl + /` surrounds the selected text with quote formatting
 - Pressing `ctrl + .` adds unordered list item formatting to the beginning of a line
@@ -50,6 +52,10 @@ Editing Documents
 - Pressing `ctrl + shift + h` save as HTML
 - Pressing `ctrl + z` will undo the last edit
 - Pressing `ctrl + h` exposes the find/replace dialog
+- Pressing the arrow bar to the right of the preview pane collapses the preview
+  - The code window adjusts to widen it's width when the pane is collapsed
+- Pressing `ctrl + shift + m` opens the metadata dialog
+  - Any data entered in the metadata dialog persists inside the metadata header in the file (verify in another text editor)
 - Pasting text copied from the editor preserves whitespace
 - When the cursor is focused on the editor, pressing `ctrl + f` exposes a find dialog allowing you to find text in the document
 - The cursor location persists per-document when switching tabs
@@ -71,9 +77,6 @@ Editing Documents
   - When a tab is switched the appropriate grammar engine is always used for the correct document
   
 ## Known Issues
-- You cannot change the width or collapse the editor or preview pane
 - Opening very large files slows the editor down significantly (perhaps this is an ACE issue?)
-- Need to implement search and replace (the current `ctrl + r` mapping may be getting in the way of the ACE default functionality)
-- Need to implemented automated UI testing
 
 **Note:** This document was written in Livewire ;)
