@@ -61,6 +61,9 @@ Editing Documents
 - The cursor location persists per-document when switching tabs
 - When opening a new document the preview pane scrolls to the top for long topics
 - When minimized, pressing `ctrl + f12` restores the editor and brings it to focus
+- Editing a document causes the tab label to have a \* next to the file name
+- When attempting to close the editor window with unsaved changes, a dialog appears listing the documents that need to be saved before exiting
+- When attempting to close a tab of a document with unsaved changes, a confirmation dialog appears confirming you want to exit without saving
 
 ## Performance
 
